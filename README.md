@@ -49,8 +49,9 @@ mis583-group07/
 ├── step4_adaptive_salience_tome.ipynb   # Class-token salience-aware matching & global similarity threshold
 ├── step5_ablation (1).ipynb             # Matched-compute ablation, feature-affinity salience & 5-split robustness
 └── step6_evit (1).ipynb                 # EViT-style pruning baseline (no fine-tuning), throughput & qualitative 
-└── step7_deitb (1).ipynb              # DeiT-B replication: salience vs. ToMe, EViT-style pruning
-├── results.zip                          # Experimental results and saved outputs
+├── step7_deitb (1).ipynb              # DeiT-B replication: salience vs. ToMe, EViT-style pruning
+└── results.zip                          # Experimental results and saved outputs
+
 ```
 
 ## Environment & How to Run
